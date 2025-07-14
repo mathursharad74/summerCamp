@@ -1,0 +1,10 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+
+# Your rule content
+- Do not change userid from integer to UUID
+-Please implement all the above features without affecting any existing functionality. Keep the changes small and isolated.
+
